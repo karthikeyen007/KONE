@@ -1,0 +1,79 @@
+# ========================
+# Node / npm
+# ========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+yarn.lock
+
+# ========================
+# Build outputs
+# ========================
+dist/
+build/
+.next/
+out/
+
+# ========================
+# Environment & Secrets
+# ========================
+.env
+.env.local
+.env.development
+.env.production
+.env.test
+*.env
+
+# ========================
+# Python / AI service
+# ========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+venv/
+env/
+.venv/
+*.egg-info/
+dist/
+*.egg
+
+# ========================
+# Logs
+# ========================
+logs/
+*.log
+
+# ========================
+# OS artifacts
+# ========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ========================
+# IDE / Editor
+# ========================
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# ========================
+# Docker
+# ========================
+.dockerignore
+
+# ========================
+# Misc
+# ========================
+coverage/
+.cache/
+*.tmp
+*.swp
